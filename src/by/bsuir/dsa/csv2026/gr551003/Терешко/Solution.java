@@ -5,12 +5,16 @@ import java.io.IOException;
 import java.util.Arrays;
 
 public class Solution {
-    private static final DataInputStream IN = new DataInputStream(System.in);
+    private static DataInputStream IN;
     private static final byte[] BUFFER = new byte[1 << 16];
     private static int length = 0;
     private static int position = 0;
 
     public static void main(String[] args) throws IOException {
+        IN = new DataInputStream(System.in);
+        length = 0;
+        position = 0;
+
         int n = (int) nextLong();
         int q = (int) nextLong();
         long[] trace = new long[n];
